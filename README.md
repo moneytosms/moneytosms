@@ -49,7 +49,7 @@ learning   agentic AI, local LLM fine-tuning
 <tr>
 <td width="33%" valign="top">
 
-**[ducktype](https://github.com/moneytosms/ducktype)** ★5
+**[ducktype](https://github.com/moneytosms/ducktype)** ★6
 Monkeytype-quality typing practice, purpose-built for real code. Syntax highlighting, multi-line snippets, IDE mode.
 
 </td>
